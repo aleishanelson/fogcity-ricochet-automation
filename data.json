@@ -1,39 +1,29 @@
 {
-  "updated": "November 28, 2026",
-  "period_label": "11/19 \u2013 11/28, 2026",
-  "total_units": 101,
+  "updated": "November 29, 2026",
+  "period_label": "11/20 \u2013 11/29, 2026",
+  "total_units": 87,
   "revenue": {
-    "yesterday": 536.48,
-    "yesterday_label": "11/28",
-    "weekly": 4392.53,
-    "monthly": 12813.51,
-    "ytd": 165740.84
+    "yesterday": 156.99,
+    "yesterday_label": "11/29",
+    "weekly": 4003.56,
+    "monthly": 12970.5,
+    "ytd": 165897.83
   },
   "top10": [
     {
       "name": "Retro Golden Gate Bridge Poster Sticker",
       "sku": "RETRO_GGB_STICKER",
-      "qty": 15
-    },
-    {
-      "name": "3 for $11",
-      "sku": "STICKERS3FOR11",
-      "qty": 15
+      "qty": 14
     },
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 14
+      "qty": 13
     },
     {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
-      "qty": 12
-    },
-    {
-      "name": "Golden Gate Travel Poster Magnet (new version)",
-      "sku": "GOLDENGATETP_MAG",
-      "qty": 10
+      "qty": 11
     },
     {
       "name": "Golden Gate Travel Poster Sticker",
@@ -41,13 +31,13 @@
       "qty": 8
     },
     {
-      "name": "Retro Painted Ladies Poster Magnet",
-      "sku": "SF_RETRO_PL_MAG",
-      "qty": 7
+      "name": "Golden Gate Travel Poster Magnet (new version)",
+      "sku": "GOLDENGATETP_MAG",
+      "qty": 8
     },
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREA_MAP_TT",
+      "name": "3 for $11",
+      "sku": "STICKERS3FOR11",
       "qty": 7
     },
     {
@@ -56,8 +46,18 @@
       "qty": 7
     },
     {
-      "name": "San Francisco Icons Magnet Set",
-      "sku": "SANFRANCISCOICONS_MAGNETSET",
+      "name": "Golden Gate Bridge Retro Postcard",
+      "sku": "SFGGBRIDGE_RETRO_PC",
+      "qty": 7
+    },
+    {
+      "name": "San Francisco Landmark Sticker Sheet",
+      "sku": "SS-SF-LDMKS",
+      "qty": 6
+    },
+    {
+      "name": "Bay Area Map",
+      "sku": "BAYAREA_MAP_TT",
       "qty": 6
     }
   ],
@@ -70,15 +70,15 @@
       "pct": 500
     },
     {
-      "name": "Bay Area 9x12",
-      "sku": "BAYAREA_BW_9X12",
+      "name": "Painted Ladies Retro Postcard",
+      "sku": "PAINTEDLADIES_RETRO_PC",
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
     },
     {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
+      "name": "Bay Area 9x12",
+      "sku": "BAYAREA_BW_9X12",
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
@@ -91,31 +91,24 @@
       "pct": 300
     },
     {
+      "name": "Seattle (ZOOMED OUT) 8x10",
+      "sku": "SEATTLE_BW_8X10",
+      "qty_recent": 2,
+      "qty_prev": 1,
+      "pct": 300
+    },
+    {
       "name": "Home Sweet Home 8x8",
       "sku": "HOMESWEETSF_8X8",
       "qty_recent": 4,
       "qty_prev": 2,
       "pct": 300
-    },
-    {
-      "name": "3 for $11",
-      "sku": "STICKERS3FOR11",
-      "qty_recent": 15,
-      "qty_prev": 9,
-      "pct": 233
     }
   ],
   "cold": [
     {
       "name": "Ferry Building Travel Poster Card",
       "sku": "FERRYBLDGTRAVELPOSTER_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Golden Gate Travel Poster 8x10",
-      "sku": "GOLDENGATE_TP_8X10",
       "qty_recent": 0,
       "qty_prev": 5,
       "pct": -100
@@ -128,10 +121,17 @@
       "pct": -100
     },
     {
-      "name": "Retro SF Ferry Building Poster Sticker",
-      "sku": "RETRO_SF_FB_STICKER",
+      "name": "SFICONS_POSTCARD_PINK",
+      "sku": "SFICONS_POSTCARD_PINK",
       "qty_recent": 0,
-      "qty_prev": 5,
+      "qty_prev": 4,
+      "pct": -100
+    },
+    {
+      "name": "The City by the Bay Pink",
+      "sku": "SFCITYBYTHEBAY_PINK_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 11,
       "pct": -100
     },
     {
@@ -142,31 +142,31 @@
       "pct": -100
     },
     {
-      "name": "SFICONS_POSTCARD_PINK",
-      "sku": "SFICONS_POSTCARD_PINK",
+      "name": "AC_SF_GGB_MAG",
+      "sku": "AC_SF_GGB_MAG",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 16,
       "pct": -100
     }
   ],
   "category_trends": [
     {
-      "category": "Keychains",
-      "qty_recent": 4,
-      "qty_prev": 28,
-      "pct": -71
-    },
-    {
       "category": "Postcards",
-      "qty_recent": 29,
-      "qty_prev": 36,
-      "pct": 61
+      "qty_recent": 31,
+      "qty_prev": 34,
+      "pct": 82
     },
     {
-      "category": "Cards",
-      "qty_recent": 20,
-      "qty_prev": 63,
-      "pct": -37
+      "category": "Keychains",
+      "qty_recent": 6,
+      "qty_prev": 28,
+      "pct": -57
+    },
+    {
+      "category": "Landmark Prints",
+      "qty_recent": 7,
+      "qty_prev": 9,
+      "pct": 56
     }
   ]
 }
