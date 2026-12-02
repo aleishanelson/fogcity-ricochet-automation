@@ -56,8 +56,8 @@
       "qty": 6
     },
     {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
+      "name": "San Francisco Landmarks Ornament",
+      "sku": "ORNAMENT-SF-LDMK",
       "qty": 6
     }
   ],
@@ -77,15 +77,15 @@
       "pct": 700
     },
     {
-      "name": "The City by the Bay Black/White",
-      "sku": "SFCITYBYTHEBAY_BW_STICKER",
+      "name": "Seattle (ZOOMED OUT) 8x10",
+      "sku": "SEATTLE_BW_8X10",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
     },
     {
-      "name": "Seattle (ZOOMED OUT) 8x10",
-      "sku": "SEATTLE_BW_8X10",
+      "name": "The City by the Bay Black/White",
+      "sku": "SFCITYBYTHEBAY_BW_STICKER",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
@@ -107,17 +107,10 @@
   ],
   "cold": [
     {
-      "name": "Ferry Building Travel Poster Card",
-      "sku": "FERRYBLDGTRAVELPOSTER_GC",
+      "name": "SF_BLOCKFONT_TOTE",
+      "sku": "SF_BLOCKFONT_TOTE",
       "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Retro SF Ferry Building Poster Sticker",
-      "sku": "RETRO_SF_FB_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 4,
       "pct": -100
     },
     {
@@ -128,8 +121,8 @@
       "pct": -100
     },
     {
-      "name": "I come with baggage",
-      "sku": "ICOMEWITHBAGGAGE_STICKER",
+      "name": "Retro SF Ferry Building Poster Sticker",
+      "sku": "RETRO_SF_FB_STICKER",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -142,10 +135,17 @@
       "pct": -100
     },
     {
-      "name": "SF_BLOCKFONT_TOTE",
-      "sku": "SF_BLOCKFONT_TOTE",
+      "name": "Ferry Building Travel Poster Card",
+      "sku": "FERRYBLDGTRAVELPOSTER_GC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "The City by the Bay Pink",
+      "sku": "SFCITYBYTHEBAY_PINK_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 10,
       "pct": -100
     }
   ],
