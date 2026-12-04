@@ -1,49 +1,29 @@
 {
-  "updated": "December 1, 2026",
-  "period_label": "11/22 \u2013 12/1, 2026",
-  "total_units": 76,
+  "updated": "December 3, 2026",
+  "period_label": "11/24 \u2013 12/3, 2026",
+  "total_units": 67,
   "revenue": {
-    "yesterday": 149.99,
-    "yesterday_label": "12/1",
-    "weekly": 3823.57,
-    "monthly": 4248.17,
-    "ytd": 166260.31
+    "yesterday": 144.98,
+    "yesterday_label": "12/3",
+    "weekly": 3847.82,
+    "monthly": 4538.14,
+    "ytd": 166550.28
   },
   "top10": [
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 12
-    },
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
       "qty": 12
     },
     {
-      "name": "ACRYLIC Golden Gate Bridge",
-      "sku": "MAG-AC-SF-GGB",
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
       "qty": 11
     },
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREA_MAP_TT",
+      "name": "ACRYLIC Golden Gate Bridge",
+      "sku": "MAG-AC-SF-GGB",
       "qty": 7
-    },
-    {
-      "name": "Golden Gate Bridge Pink Sticker",
-      "sku": "GGBRIDGE_PINK_STICKER",
-      "qty": 6
-    },
-    {
-      "name": "Golden Gate Travel Poster Sticker",
-      "sku": "GGTRAVELPOSTER_STICKER",
-      "qty": 6
-    },
-    {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
-      "qty": 6
     },
     {
       "name": "Golden Gate Travel Poster Magnet (new version)",
@@ -51,13 +31,33 @@
       "qty": 6
     },
     {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
+      "name": "3 for $11",
+      "sku": "STICKERS3FOR11",
+      "qty": 6
+    },
+    {
+      "name": "SFO Luggage Tag Keychain",
+      "sku": "KC-SFO-LUGGAGETAG",
       "qty": 5
     },
     {
       "name": "ACRYLIC Ferry Building",
       "sku": "MAG-AC-SF-FERRYB",
+      "qty": 5
+    },
+    {
+      "name": "Golden Gate Travel Poster Sticker",
+      "sku": "GGTRAVELPOSTER_STICKER",
+      "qty": 5
+    },
+    {
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty": 5
+    },
+    {
+      "name": "Golden Gate Bridge Retro Postcard",
+      "sku": "SFGGBRIDGE_RETRO_PC",
       "qty": 5
     }
   ],
@@ -70,59 +70,45 @@
       "pct": 300
     },
     {
-      "name": "Home Sweet Home 8x8",
-      "sku": "HOMESWEETSF_8X8",
-      "qty_recent": 4,
-      "qty_prev": 2,
+      "name": "Painted Lady Keychain- Blue",
+      "sku": "KC-PAINTEDLADY-BLUE",
+      "qty_recent": 2,
+      "qty_prev": 1,
       "pct": 300
     },
     {
-      "name": "UC Davis 8x10",
-      "sku": "UCDAVIS_BW_8X10",
+      "name": "Lombard Street Retro Postcard",
+      "sku": "LOMBARDST_RETRO_PC",
       "qty_recent": 3,
       "qty_prev": 2,
       "pct": 200
     },
     {
-      "name": "Bay Area 9x12",
-      "sku": "BAYAREA_BW_9X12",
+      "name": "West Coast Best Coast",
+      "sku": "WESTBESTCOAST_MAG",
       "qty_recent": 3,
       "qty_prev": 2,
       "pct": 200
     },
     {
-      "name": "Colored Pencil Kit (Blue Cap)",
-      "sku": "COLOREDPENCILKIT_BLUE",
+      "name": "Pennant",
+      "sku": "SFPENNANT_STICKER",
       "qty_recent": 2,
       "qty_prev": 0,
       "pct": 150
     },
     {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
-      "qty_recent": 5,
+      "name": "Ferry Building Travel Poster 8x10",
+      "sku": "FERRYBUILDING_TP_8X10",
+      "qty_recent": 3,
       "qty_prev": 0,
       "pct": 150
     }
   ],
   "cold": [
     {
-      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
-      "sku": "FW_ILLUSTRATED_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "The City by the Bay Black/White",
-      "sku": "SFCITYBYTHEBAY_BW_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "CA State White and Black",
-      "sku": "CA_BLOCKFONT_BW_STICKER",
+      "name": "SF_BLOCKFONT_TOTE",
+      "sku": "SF_BLOCKFONT_TOTE",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -131,21 +117,35 @@
       "name": "Cal Poly SLO",
       "sku": "TT-CAMPUS-CALPOLYSLO",
       "qty_recent": 0,
-      "qty_prev": 7,
+      "qty_prev": 6,
       "pct": -100
     },
     {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
+      "name": "Twists and Turns",
+      "sku": "TWISTSANDTURNS_GC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 6,
       "pct": -100
     },
     {
-      "name": "The City by the Bay Pink",
-      "sku": "SFCITYBYTHEBAY_PINK_STICKER",
+      "name": "Take the scenic route",
+      "sku": "SCENICROUTE_49MILE_MAG",
       "qty_recent": 0,
-      "qty_prev": 9,
+      "qty_prev": 6,
+      "pct": -100
+    },
+    {
+      "name": "AC_SF_GGB_MAG",
+      "sku": "AC_SF_GGB_MAG",
+      "qty_recent": 0,
+      "qty_prev": 11,
+      "pct": -100
+    },
+    {
+      "name": "Red SF Pill",
+      "sku": "PILL_SF_RED_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 5,
       "pct": -100
     }
   ],
@@ -153,20 +153,20 @@
     {
       "category": "Landmark Prints",
       "qty_recent": 8,
-      "qty_prev": 9,
-      "pct": 78
-    },
-    {
-      "category": "Keychains",
-      "qty_recent": 6,
-      "qty_prev": 29,
-      "pct": -59
+      "qty_prev": 10,
+      "pct": 60
     },
     {
       "category": "Cards",
       "qty_recent": 14,
       "qty_prev": 65,
       "pct": -57
+    },
+    {
+      "category": "Tea Towels",
+      "qty_recent": 11,
+      "qty_prev": 41,
+      "pct": -46
     }
   ]
 }
