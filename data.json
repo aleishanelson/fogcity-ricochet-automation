@@ -77,13 +77,6 @@
       "pct": 300
     },
     {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
-      "qty_recent": 3,
-      "qty_prev": 2,
-      "pct": 200
-    },
-    {
       "name": "West Coast Best Coast",
       "sku": "WESTBESTCOAST_MAG",
       "qty_recent": 3,
@@ -91,11 +84,11 @@
       "pct": 200
     },
     {
-      "name": "Pennant",
-      "sku": "SFPENNANT_STICKER",
-      "qty_recent": 2,
-      "qty_prev": 0,
-      "pct": 150
+      "name": "Lombard Street Retro Postcard",
+      "sku": "LOMBARDST_RETRO_PC",
+      "qty_recent": 3,
+      "qty_prev": 2,
+      "pct": 200
     },
     {
       "name": "Ferry Building Travel Poster 8x10",
@@ -103,35 +96,49 @@
       "qty_recent": 3,
       "qty_prev": 0,
       "pct": 150
+    },
+    {
+      "name": "Pennant",
+      "sku": "SFPENNANT_STICKER",
+      "qty_recent": 2,
+      "qty_prev": 0,
+      "pct": 150
     }
   ],
   "cold": [
     {
-      "name": "SF_BLOCKFONT_TOTE",
-      "sku": "SF_BLOCKFONT_TOTE",
+      "name": "I come with baggage",
+      "sku": "ICOMEWITHBAGGAGE_STICKER",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "Cal Poly SLO",
-      "sku": "TT-CAMPUS-CALPOLYSLO",
+      "name": "3 for $11",
+      "sku": "POSTCARDS3FOR11",
       "qty_recent": 0,
-      "qty_prev": 6,
+      "qty_prev": 11,
       "pct": -100
     },
     {
-      "name": "Twists and Turns",
-      "sku": "TWISTSANDTURNS_GC",
+      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
+      "sku": "FW_ILLUSTRATED_STICKER",
       "qty_recent": 0,
-      "qty_prev": 6,
+      "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "Take the scenic route",
-      "sku": "SCENICROUTE_49MILE_MAG",
+      "name": "State of California 8x10",
+      "sku": "STATEOFCALIFORNIA_BW_8X10",
       "qty_recent": 0,
-      "qty_prev": 6,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "San Francisco Map",
+      "sku": "SFMAP_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -139,13 +146,6 @@
       "sku": "AC_SF_GGB_MAG",
       "qty_recent": 0,
       "qty_prev": 11,
-      "pct": -100
-    },
-    {
-      "name": "Red SF Pill",
-      "sku": "PILL_SF_RED_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 5,
       "pct": -100
     }
   ],
@@ -163,10 +163,10 @@
       "pct": -57
     },
     {
-      "category": "Tea Towels",
-      "qty_recent": 11,
-      "qty_prev": 41,
-      "pct": -46
+      "category": "Stickers",
+      "qty_recent": 47,
+      "qty_prev": 156,
+      "pct": -40
     }
   ]
 }
