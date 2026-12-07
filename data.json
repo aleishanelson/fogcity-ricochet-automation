@@ -1,33 +1,53 @@
 {
-  "updated": "December 4, 2026",
-  "period_label": "11/25 \u2013 12/4, 2026",
-  "total_units": 60,
+  "updated": "December 5, 2026",
+  "period_label": "11/26 \u2013 12/5, 2026",
+  "total_units": 68,
   "revenue": {
-    "yesterday": 177.97,
-    "yesterday_label": "12/4",
-    "weekly": 3896.57,
-    "monthly": 4716.11,
-    "ytd": 166728.25
+    "yesterday": 656.49,
+    "yesterday_label": "12/5",
+    "weekly": 4016.58,
+    "monthly": 5372.6,
+    "ytd": 167384.74
   },
   "top10": [
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 11
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 8
+      "qty": 9
     },
     {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
-      "qty": 6
+      "qty": 7
+    },
+    {
+      "name": "Golden Gate Bridge Pink Sticker",
+      "sku": "GGBRIDGE_PINK_STICKER",
+      "qty": 7
+    },
+    {
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
+      "qty": 7
     },
     {
       "name": "3 for $11",
       "sku": "STICKERS3FOR11",
+      "qty": 7
+    },
+    {
+      "name": "San Francisco Landmarks Ornament",
+      "sku": "ORNAMENT-SF-LDMK",
+      "qty": 7
+    },
+    {
+      "name": "Golden Gate Bridge Retro Postcard",
+      "sku": "SFGGBRIDGE_RETRO_PC",
+      "qty": 6
+    },
+    {
+      "name": "SF City Name",
+      "sku": "SFCITYNAME_STICKER",
       "qty": 6
     },
     {
@@ -36,29 +56,9 @@
       "qty": 6
     },
     {
-      "name": "Golden Gate Bridge Retro Postcard",
-      "sku": "SFGGBRIDGE_RETRO_PC",
-      "qty": 5
-    },
-    {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
-      "qty": 5
-    },
-    {
-      "name": "SFO Luggage Tag Keychain",
-      "sku": "KC-SFO-LUGGAGETAG",
-      "qty": 5
-    },
-    {
-      "name": "ACRYLIC Ferry Building",
-      "sku": "MAG-AC-SF-FERRYB",
-      "qty": 4
-    },
-    {
-      "name": "Golden Gate Travel Poster Magnet (new version)",
-      "sku": "GOLDENGATETP_MAG",
-      "qty": 4
+      "name": "ACRYLIC Painted Ladies",
+      "sku": "MAG-AC-SF-PLADIES",
+      "qty": 6
     }
   ],
   "hot": [
@@ -70,11 +70,11 @@
       "pct": 300
     },
     {
-      "name": "Ferry Building Travel Poster 8x10",
-      "sku": "FERRYBUILDING_TP_8X10",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
+      "name": "Pennant",
+      "sku": "SFPENNANT_STICKER",
+      "qty_recent": 3,
+      "qty_prev": 0,
+      "pct": 150
     },
     {
       "name": "Palace of Fine Arts Film Postcard",
@@ -84,61 +84,33 @@
       "pct": 150
     },
     {
-      "name": "Pennant",
-      "sku": "SFPENNANT_STICKER",
-      "qty_recent": 2,
+      "name": "ACRYLIC Painted Ladies",
+      "sku": "MAG-AC-SF-PLADIES",
+      "qty_recent": 6,
       "qty_prev": 0,
       "pct": 150
     },
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREAMAP_GC",
-      "qty_recent": 2,
-      "qty_prev": 2,
-      "pct": 100
+      "name": "SF City Name",
+      "sku": "SFCITYNAME_STICKER",
+      "qty_recent": 6,
+      "qty_prev": 5,
+      "pct": 140
     },
     {
-      "name": "Wishing You A Sweet Birthday Card",
-      "sku": "SWEETBDAY_GC",
-      "qty_recent": 2,
-      "qty_prev": 2,
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
+      "qty_recent": 5,
+      "qty_prev": 5,
       "pct": 100
     }
   ],
   "cold": [
     {
-      "name": "The City by the Bay Pink",
-      "sku": "SFCITYBYTHEBAY_PINK_STICKER",
+      "name": "I come with baggage",
+      "sku": "ICOMEWITHBAGGAGE_STICKER",
       "qty_recent": 0,
-      "qty_prev": 7,
-      "pct": -100
-    },
-    {
-      "name": "AC_SF_GGB_MAG",
-      "sku": "AC_SF_GGB_MAG",
-      "qty_recent": 0,
-      "qty_prev": 9,
-      "pct": -100
-    },
-    {
-      "name": "3 for $11",
-      "sku": "POSTCARDS3FOR11",
-      "qty_recent": 0,
-      "qty_prev": 11,
-      "pct": -100
-    },
-    {
-      "name": "Ferry Building Travel Poster Card",
-      "sku": "FERRYBLDGTRAVELPOSTER_GC",
-      "qty_recent": 0,
-      "qty_prev": 4,
-      "pct": -100
-    },
-    {
-      "name": "Retro Ferry Building Poster Magnet",
-      "sku": "SF_RETRO_FB_MAG",
-      "qty_recent": 0,
-      "qty_prev": 8,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -147,26 +119,54 @@
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
+    },
+    {
+      "name": "ACRYLIC SFO Luggage tag",
+      "sku": "AC_SF_SFO_MAG",
+      "qty_recent": 0,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "SFCITYBYTHEBAY_CIRCLE_STICKER-2",
+      "sku": "SFCITYBYTHEBAY_CIRCLE_STICKER-2",
+      "qty_recent": 0,
+      "qty_prev": 7,
+      "pct": -100
+    },
+    {
+      "name": "Twists and Turns",
+      "sku": "TWISTSANDTURNS_GC",
+      "qty_recent": 0,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "Ferry Building Travel Poster Card",
+      "sku": "FERRYBLDGTRAVELPOSTER_GC",
+      "qty_recent": 0,
+      "qty_prev": 4,
+      "pct": -100
     }
   ],
   "category_trends": [
     {
       "category": "Cards",
       "qty_recent": 13,
-      "qty_prev": 71,
+      "qty_prev": 70,
       "pct": -63
     },
     {
       "category": "Stickers",
-      "qty_recent": 41,
-      "qty_prev": 160,
-      "pct": -49
+      "qty_recent": 51,
+      "qty_prev": 164,
+      "pct": -38
     },
     {
-      "category": "Map Prints",
-      "qty_recent": 13,
-      "qty_prev": 51,
-      "pct": -49
+      "category": "Magnets",
+      "qty_recent": 55,
+      "qty_prev": 151,
+      "pct": -27
     }
   ]
 }
