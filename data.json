@@ -1,28 +1,33 @@
 {
-  "updated": "December 6, 2026",
-  "period_label": "11/27 \u2013 12/6, 2026",
-  "total_units": 74,
+  "updated": "December 7, 2026",
+  "period_label": "11/28 \u2013 12/7, 2026",
+  "total_units": 77,
   "revenue": {
-    "yesterday": 586.99,
-    "yesterday_label": "12/6",
-    "weekly": 4446.58,
-    "monthly": 5959.59,
-    "ytd": 167971.73
+    "yesterday": 204.0,
+    "yesterday_label": "12/7",
+    "weekly": 4438.09,
+    "monthly": 6163.59,
+    "ytd": 168175.73
   },
   "top10": [
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 12
+      "qty": 11
+    },
+    {
+      "name": "San Francisco Landmarks Ornament",
+      "sku": "ORNAMENT-SF-LDMK",
+      "qty": 9
+    },
+    {
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty": 8
     },
     {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
-      "qty": 8
-    },
-    {
-      "name": "ACRYLIC Golden Gate Bridge",
-      "sku": "MAG-AC-SF-GGB",
       "qty": 8
     },
     {
@@ -31,8 +36,13 @@
       "qty": 7
     },
     {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
+      "name": "ACRYLIC Golden Gate Bridge",
+      "sku": "MAG-AC-SF-GGB",
+      "qty": 7
+    },
+    {
+      "name": "Golden Gate Bridge Pink Sticker",
+      "sku": "GGBRIDGE_PINK_STICKER",
       "qty": 7
     },
     {
@@ -41,27 +51,24 @@
       "qty": 7
     },
     {
-      "name": "San Francisco Landmarks Ornament",
-      "sku": "ORNAMENT-SF-LDMK",
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
       "qty": 7
     },
     {
-      "name": "Golden Gate Bridge Pink Sticker",
-      "sku": "GGBRIDGE_PINK_STICKER",
-      "qty": 6
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 6
-    },
-    {
-      "name": "Retro Painted Ladies Poster Magnet",
-      "sku": "SF_RETRO_PL_MAG",
+      "name": "Golden Gate Travel Poster Magnet (new version)",
+      "sku": "GOLDENGATETP_MAG",
       "qty": 6
     }
   ],
   "hot": [
+    {
+      "name": "UC Berkeley 8x10",
+      "sku": "BERKELEY_CAMPUS_BW_8X10",
+      "qty_recent": 3,
+      "qty_prev": 1,
+      "pct": 500
+    },
     {
       "name": "Wishing You A Sweet Birthday Card",
       "sku": "SWEETBDAY_GC",
@@ -77,47 +84,61 @@
       "pct": 200
     },
     {
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
+      "qty_recent": 7,
+      "qty_prev": 5,
+      "pct": 180
+    },
+    {
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty_recent": 8,
+      "qty_prev": 6,
+      "pct": 167
+    },
+    {
       "name": "ACRYLIC Painted Ladies",
       "sku": "MAG-AC-SF-PLADIES",
       "qty_recent": 7,
-      "qty_prev": 0,
-      "pct": 150
-    },
-    {
-      "name": "Pennant",
-      "sku": "SFPENNANT_STICKER",
-      "qty_recent": 4,
-      "qty_prev": 0,
-      "pct": 150
-    },
-    {
-      "name": "Palace of Fine Arts Film Postcard",
-      "sku": "PC-SF-06",
-      "qty_recent": 2,
-      "qty_prev": 0,
-      "pct": 150
-    },
-    {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
-      "qty_recent": 2,
       "qty_prev": 0,
       "pct": 150
     }
   ],
   "cold": [
     {
-      "name": "UC Davis",
-      "sku": "TT-CAMPUS-UCDAVIS",
+      "name": "UC Berkeley",
+      "sku": "TT-CAMPUS-BERKELEY",
+      "qty_recent": 0,
+      "qty_prev": 6,
+      "pct": -100
+    },
+    {
+      "name": "I'd Climb Any Hill",
+      "sku": "IDCLIMBANYHILL_GC",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "San Francisco Map",
-      "sku": "SFMAP_GC",
+      "name": "The City by the Bay Black/White",
+      "sku": "SFCITYBYTHEBAY_BW_STICKER",
       "qty_recent": 0,
       "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Ferry Building Travel Poster Magnet",
+      "sku": "FERRYBUILDINGTP_MAG",
+      "qty_recent": 0,
+      "qty_prev": 7,
+      "pct": -100
+    },
+    {
+      "name": "Retro Ferry Building Poster Magnet",
+      "sku": "SF_RETRO_FB_MAG",
+      "qty_recent": 0,
+      "qty_prev": 7,
       "pct": -100
     },
     {
@@ -126,47 +147,26 @@
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
-    },
-    {
-      "name": "I'd Climb Any Hill",
-      "sku": "IDCLIMBANYHILL_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "AC_SF_GGB_MAG",
-      "sku": "AC_SF_GGB_MAG",
-      "qty_recent": 0,
-      "qty_prev": 6,
-      "pct": -100
-    },
-    {
-      "name": "SF_BLOCKFONT_TOTE",
-      "sku": "SF_BLOCKFONT_TOTE",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
     }
   ],
   "category_trends": [
     {
-      "category": "Cards",
-      "qty_recent": 18,
-      "qty_prev": 66,
-      "pct": -47
-    },
-    {
       "category": "Landmark Prints",
       "qty_recent": 8,
-      "qty_prev": 11,
-      "pct": 45
+      "qty_prev": 10,
+      "pct": 60
     },
     {
       "category": "Tea Towels",
-      "qty_recent": 14,
+      "qty_recent": 11,
       "qty_prev": 40,
-      "pct": -32
+      "pct": -45
+    },
+    {
+      "category": "Cards",
+      "qty_recent": 20,
+      "qty_prev": 65,
+      "pct": -38
     }
   ]
 }
