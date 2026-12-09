@@ -98,21 +98,14 @@
       "pct": 167
     },
     {
-      "name": "ACRYLIC Painted Ladies",
-      "sku": "MAG-AC-SF-PLADIES",
-      "qty_recent": 7,
+      "name": "Pennant",
+      "sku": "SFPENNANT_STICKER",
+      "qty_recent": 4,
       "qty_prev": 0,
       "pct": 150
     }
   ],
   "cold": [
-    {
-      "name": "UC Berkeley",
-      "sku": "TT-CAMPUS-BERKELEY",
-      "qty_recent": 0,
-      "qty_prev": 6,
-      "pct": -100
-    },
     {
       "name": "I'd Climb Any Hill",
       "sku": "IDCLIMBANYHILL_GC",
@@ -121,17 +114,24 @@
       "pct": -100
     },
     {
-      "name": "The City by the Bay Black/White",
-      "sku": "SFCITYBYTHEBAY_BW_STICKER",
+      "name": "UC Davis",
+      "sku": "TT-CAMPUS-UCDAVIS",
       "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Ferry Building Travel Poster Magnet",
-      "sku": "FERRYBUILDINGTP_MAG",
+      "name": "AC_SF_GGB_MAG",
+      "sku": "AC_SF_GGB_MAG",
       "qty_recent": 0,
-      "qty_prev": 7,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "Ferry Building Travel Poster Card",
+      "sku": "FERRYBLDGTRAVELPOSTER_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -142,8 +142,8 @@
       "pct": -100
     },
     {
-      "name": "Ferry Building Travel Poster Card",
-      "sku": "FERRYBLDGTRAVELPOSTER_GC",
+      "name": "San Francisco Map",
+      "sku": "SFMAP_GC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
