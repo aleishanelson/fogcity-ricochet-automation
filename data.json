@@ -84,13 +84,6 @@
       "pct": 300
     },
     {
-      "name": "SF Landmark Notebooks (Set of 3)",
-      "sku": "NB-SFICONS-3P",
-      "qty_recent": 6,
-      "qty_prev": 4,
-      "pct": 200
-    },
-    {
       "name": "Painted Lady Keychain- Pink",
       "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 3,
@@ -98,31 +91,38 @@
       "pct": 200
     },
     {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
-      "qty_recent": 3,
+      "name": "SF Landmark Notebooks (Set of 3)",
+      "sku": "NB-SFICONS-3P",
+      "qty_recent": 6,
+      "qty_prev": 4,
+      "pct": 200
+    },
+    {
+      "name": "UCLA 8x10",
+      "sku": "UCLA_BW_8X10",
+      "qty_recent": 2,
       "qty_prev": 0,
       "pct": 150
     }
   ],
   "cold": [
     {
-      "name": "San Francisco 8x10",
-      "sku": "SF_BW_8X10",
+      "name": "Lombard Street Retro Postcard",
+      "sku": "LOMBARDST_RETRO_PC",
       "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 5,
       "pct": -100
     },
     {
-      "name": "The City by the Bay Black/White",
-      "sku": "SFCITYBYTHEBAY_BW_STICKER",
+      "name": "Ferry Building Travel Poster Magnet",
+      "sku": "FERRYBUILDINGTP_MAG",
       "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 6,
       "pct": -100
     },
     {
-      "name": "Fog City Embroidered Dad Hat - Light Blue",
-      "sku": "DH-004-LB",
+      "name": "I'd Climb Any Hill",
+      "sku": "IDCLIMBANYHILL_GC",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
@@ -135,15 +135,15 @@
       "pct": -100
     },
     {
-      "name": "UC Davis",
-      "sku": "TT-CAMPUS-UCDAVIS",
+      "name": "Fisherman's Wharf Retro Postcard",
+      "sku": "FISHERMANSWHARF_RETRO_PC",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Ferry Building Travel Poster Magnet",
-      "sku": "FERRYBUILDINGTP_MAG",
+      "name": "Retro Ferry Building Poster Magnet",
+      "sku": "SF_RETRO_FB_MAG",
       "qty_recent": 0,
       "qty_prev": 6,
       "pct": -100
