@@ -1,39 +1,29 @@
 {
-  "updated": "December 9, 2026",
-  "period_label": "11/30 \u2013 12/9, 2026",
+  "updated": "December 10, 2026",
+  "period_label": "12/1 \u2013 12/10, 2026",
   "total_units": 74,
   "revenue": {
-    "yesterday": 225.98,
-    "yesterday_label": "12/9",
-    "weekly": 4656.59,
-    "monthly": 6677.07,
-    "ytd": 168689.21
+    "yesterday": 212.97,
+    "yesterday_label": "12/10",
+    "weekly": 4724.58,
+    "monthly": 6890.04,
+    "ytd": 168902.18
   },
   "top10": [
     {
-      "name": "SF Illustrated Landmark",
-      "sku": "LDMKS_SF_MAG",
-      "qty": 10
-    },
-    {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
+      "qty": 11
+    },
+    {
+      "name": "SF Illustrated Landmark",
+      "sku": "LDMKS_SF_MAG",
       "qty": 9
     },
     {
       "name": "San Francisco Landmarks Ornament",
       "sku": "ORNAMENT-SF-LDMK",
-      "qty": 9
-    },
-    {
-      "name": "Golden Gate Bridge Pink Sticker",
-      "sku": "GGBRIDGE_PINK_STICKER",
-      "qty": 7
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 7
+      "qty": 8
     },
     {
       "name": "Home Sweet SF (flat)",
@@ -46,8 +36,18 @@
       "qty": 7
     },
     {
-      "name": "ACRYLIC Golden Gate Bridge",
-      "sku": "MAG-AC-SF-GGB",
+      "name": "Golden Gate Bridge Pink Sticker",
+      "sku": "GGBRIDGE_PINK_STICKER",
+      "qty": 7
+    },
+    {
+      "name": "3 for $11",
+      "sku": "POSTCARDS3FOR11",
+      "qty": 7
+    },
+    {
+      "name": "SF Pink Icons Magnet",
+      "sku": "SF_PINKICONS_MAG",
       "qty": 6
     },
     {
@@ -56,8 +56,8 @@
       "qty": 6
     },
     {
-      "name": "ACRYLIC Painted Ladies",
-      "sku": "MAG-AC-SF-PLADIES",
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
       "qty": 6
     }
   ],
@@ -79,16 +79,9 @@
     {
       "name": "Wishing You A Sweet Birthday Card",
       "sku": "SWEETBDAY_GC",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 3,
-      "qty_prev": 2,
-      "pct": 200
+      "qty_prev": 1,
+      "pct": 500
     },
     {
       "name": "SF Landmark Notebooks (Set of 3)",
@@ -98,21 +91,21 @@
       "pct": 200
     },
     {
-      "name": "UCLA 8x10",
-      "sku": "UCLA_BW_8X10",
-      "qty_recent": 2,
-      "qty_prev": 0,
-      "pct": 150
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
+      "qty_recent": 3,
+      "qty_prev": 2,
+      "pct": 200
+    },
+    {
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
+      "qty_recent": 3,
+      "qty_prev": 2,
+      "pct": 200
     }
   ],
   "cold": [
-    {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
     {
       "name": "Ferry Building Travel Poster Magnet",
       "sku": "FERRYBUILDINGTP_MAG",
@@ -121,10 +114,10 @@
       "pct": -100
     },
     {
-      "name": "I'd Climb Any Hill",
-      "sku": "IDCLIMBANYHILL_GC",
+      "name": "Seattle (ZOOMED OUT) 8x10",
+      "sku": "SEATTLE_BW_8X10",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -135,38 +128,45 @@
       "pct": -100
     },
     {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
+      "name": "Fog City Embroidered Dad Hat - Light Blue",
+      "sku": "DH-004-LB",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Retro Ferry Building Poster Magnet",
-      "sku": "SF_RETRO_FB_MAG",
+      "name": "The City by the Bay Black/White",
+      "sku": "SFCITYBYTHEBAY_BW_STICKER",
       "qty_recent": 0,
-      "qty_prev": 6,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "UC Davis",
+      "sku": "TT-CAMPUS-UCDAVIS",
+      "qty_recent": 0,
+      "qty_prev": 4,
       "pct": -100
     }
   ],
   "category_trends": [
     {
       "category": "Keychains",
-      "qty_recent": 15,
-      "qty_prev": 20,
-      "pct": 50
+      "qty_recent": 16,
+      "qty_prev": 22,
+      "pct": 45
     },
     {
       "category": "Tea Towels",
-      "qty_recent": 11,
-      "qty_prev": 39,
-      "pct": -44
+      "qty_recent": 13,
+      "qty_prev": 40,
+      "pct": -35
     },
     {
-      "category": "Landmark Prints",
-      "qty_recent": 7,
-      "qty_prev": 10,
-      "pct": 40
+      "category": "Pencil Pouches",
+      "qty_recent": 3,
+      "qty_prev": 9,
+      "pct": -33
     }
   ]
 }
