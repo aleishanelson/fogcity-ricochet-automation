@@ -107,22 +107,15 @@
   ],
   "cold": [
     {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
+      "name": "Ferry Building Travel Poster Magnet",
+      "sku": "FERRYBUILDINGTP_MAG",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 6,
       "pct": -100
     },
     {
-      "name": "CA State Blue",
-      "sku": "CA_BLOCKFONT_BLUE_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Painted Lady Keychain- Blue",
-      "sku": "KC-PAINTEDLADY-BLUE",
+      "name": "Seattle (ZOOMED OUT) 8x10",
+      "sku": "SEATTLE_BW_8X10",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -135,17 +128,24 @@
       "pct": -100
     },
     {
-      "name": "Ferry Building Travel Poster Magnet",
-      "sku": "FERRYBUILDINGTP_MAG",
+      "name": "Lombard Street Retro Postcard",
+      "sku": "LOMBARDST_RETRO_PC",
       "qty_recent": 0,
-      "qty_prev": 6,
+      "qty_prev": 5,
       "pct": -100
     },
     {
-      "name": "UC Davis",
-      "sku": "TT-CAMPUS-UCDAVIS",
+      "name": "Fog City Embroidered Dad Hat - Light Blue",
+      "sku": "DH-004-LB",
       "qty_recent": 0,
       "qty_prev": 4,
+      "pct": -100
+    },
+    {
+      "name": "The City by the Bay Black/White",
+      "sku": "SFCITYBYTHEBAY_BW_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 3,
       "pct": -100
     }
   ],
