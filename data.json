@@ -107,13 +107,6 @@
   ],
   "cold": [
     {
-      "name": "ACRYLIC Fishermans Wharf",
-      "sku": "MAG-AC-SF-FWHARF",
-      "qty_recent": 0,
-      "qty_prev": 4,
-      "pct": -100
-    },
-    {
       "name": "Lombard Street Retro Postcard",
       "sku": "LOMBARDST_RETRO_PC",
       "qty_recent": 0,
@@ -121,15 +114,22 @@
       "pct": -100
     },
     {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
+      "name": "ACRYLIC Fishermans Wharf",
+      "sku": "MAG-AC-SF-FWHARF",
       "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
+      "name": "SF Icons Pencil Pouch - Blue",
+      "sku": "PP-SF-CB-01",
+      "qty_recent": 0,
+      "qty_prev": 10,
+      "pct": -100
+    },
+    {
+      "name": "Fisherman's Wharf Retro Postcard",
+      "sku": "FISHERMANSWHARF_RETRO_PC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -142,25 +142,25 @@
       "pct": -100
     },
     {
-      "name": "SF Icons Pencil Pouch - Blue",
-      "sku": "PP-SF-CB-01",
+      "name": "CA State Blue",
+      "sku": "CA_BLOCKFONT_BLUE_STICKER",
       "qty_recent": 0,
-      "qty_prev": 10,
+      "qty_prev": 3,
       "pct": -100
     }
   ],
   "category_trends": [
     {
-      "category": "Pencil Pouches",
-      "qty_recent": 0,
-      "qty_prev": 10,
-      "pct": -100
-    },
-    {
       "category": "Keychains",
       "qty_recent": 21,
       "qty_prev": 21,
       "pct": 100
+    },
+    {
+      "category": "Pencil Pouches",
+      "qty_recent": 0,
+      "qty_prev": 10,
+      "pct": -100
     },
     {
       "category": "Map Prints",
