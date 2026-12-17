@@ -77,13 +77,6 @@
       "pct": 500
     },
     {
-      "name": "CA State White and Black",
-      "sku": "CA_BLOCKFONT_BW_STICKER",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
       "name": "Stanford",
       "sku": "TT-CAMPUS-STANFORD",
       "qty_recent": 2,
@@ -98,8 +91,15 @@
       "pct": 300
     },
     {
-      "name": "Knitted Merry Christmas Sweater",
-      "sku": "KNITTEDSWEATER_GC",
+      "name": "UCLA 8x10",
+      "sku": "UCLA_BW_8X10",
+      "qty_recent": 2,
+      "qty_prev": 1,
+      "pct": 300
+    },
+    {
+      "name": "CA State White and Black",
+      "sku": "CA_BLOCKFONT_BW_STICKER",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
@@ -107,8 +107,8 @@
   ],
   "cold": [
     {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
+      "name": "Bay Area Map",
+      "sku": "BAYAREAMAP_GC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -121,17 +121,10 @@
       "pct": -100
     },
     {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Bay Area Map",
-      "sku": "BAYAREAMAP_GC",
-      "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 4,
       "pct": -100
     },
     {
@@ -142,10 +135,17 @@
       "pct": -100
     },
     {
-      "name": "ACRYLIC Fishermans Wharf",
-      "sku": "MAG-AC-SF-FWHARF",
+      "name": "Fisherman's Wharf Retro Postcard",
+      "sku": "FISHERMANSWHARF_RETRO_PC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Painted Ladies Retro Postcard",
+      "sku": "PAINTEDLADIES_RETRO_PC",
+      "qty_recent": 0,
+      "qty_prev": 3,
       "pct": -100
     }
   ],
