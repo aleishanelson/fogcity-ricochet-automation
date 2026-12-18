@@ -1,13 +1,13 @@
 {
-  "updated": "December 16, 2026",
-  "period_label": "12/7 \u2013 12/16, 2026",
-  "total_units": 90,
+  "updated": "December 17, 2026",
+  "period_label": "12/8 \u2013 12/17, 2026",
+  "total_units": 91,
   "revenue": {
-    "yesterday": 436.96,
-    "yesterday_label": "12/16",
-    "weekly": 5386.42,
-    "monthly": 9690.81,
-    "ytd": 171702.95
+    "yesterday": 194.48,
+    "yesterday_label": "12/17",
+    "weekly": 5367.93,
+    "monthly": 9885.29,
+    "ytd": 171897.43
   },
   "top10": [
     {
@@ -26,9 +26,19 @@
       "qty": 11
     },
     {
+      "name": "Bay Area Map",
+      "sku": "BAYAREA_MAP_TT",
+      "qty": 9
+    },
+    {
       "name": "Retro Golden Gate Bridge Poster Magnet",
       "sku": "SF_RETRO_GGB_MAG",
-      "qty": 9
+      "qty": 8
+    },
+    {
+      "name": "West Coast Best Coast",
+      "sku": "WESTCOASTBESTCOAST_STICKER",
+      "qty": 8
     },
     {
       "name": "Twists and Turns",
@@ -36,23 +46,13 @@
       "qty": 8
     },
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREA_MAP_TT",
-      "qty": 8
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
+      "name": "ACRYLIC Golden Gate Bridge",
+      "sku": "MAG-AC-SF-GGB",
       "qty": 7
     },
     {
       "name": "SF Landmark Notebooks (Set of 3)",
       "sku": "NB-SFICONS-3P",
-      "qty": 7
-    },
-    {
-      "name": "West Coast Best Coast",
-      "sku": "WESTCOASTBESTCOAST_STICKER",
       "qty": 7
     },
     {
@@ -63,11 +63,11 @@
   ],
   "hot": [
     {
-      "name": "Twists and Turns",
-      "sku": "TWISTSANDTURNS_GC",
-      "qty_recent": 8,
+      "name": "Seasons Greetings",
+      "sku": "SEASONSGREETINGS_GC",
+      "qty_recent": 3,
       "qty_prev": 1,
-      "pct": 1500
+      "pct": 500
     },
     {
       "name": "City By The Bay Local Notion",
@@ -77,38 +77,52 @@
       "pct": 500
     },
     {
-      "name": "Stanford",
-      "sku": "TT-CAMPUS-STANFORD",
-      "qty_recent": 2,
+      "name": "Knitted Merry Christmas Sweater",
+      "sku": "KNITTEDSWEATER_GC",
+      "qty_recent": 3,
       "qty_prev": 1,
-      "pct": 300
-    },
-    {
-      "name": "SF Bridge Dad Hat - Navy",
-      "sku": "DH-001-NB",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
-      "name": "UCLA 8x10",
-      "sku": "UCLA_BW_8X10",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
+      "pct": 500
     },
     {
       "name": "CA State White and Black",
       "sku": "CA_BLOCKFONT_BW_STICKER",
-      "qty_recent": 2,
+      "qty_recent": 3,
       "qty_prev": 1,
-      "pct": 300
+      "pct": 500
+    },
+    {
+      "name": "SF Bridge Dad Hat - Navy",
+      "sku": "DH-001-NB",
+      "qty_recent": 3,
+      "qty_prev": 1,
+      "pct": 500
+    },
+    {
+      "name": "Twists and Turns",
+      "sku": "TWISTSANDTURNS_GC",
+      "qty_recent": 8,
+      "qty_prev": 3,
+      "pct": 433
     }
   ],
   "cold": [
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREAMAP_GC",
+      "name": "ACRYLIC Fishermans Wharf",
+      "sku": "MAG-AC-SF-FWHARF",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
+      "qty_recent": 0,
+      "qty_prev": 4,
+      "pct": -100
+    },
+    {
+      "name": "Painted Ladies Retro Postcard",
+      "sku": "PAINTEDLADIES_RETRO_PC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -121,10 +135,10 @@
       "pct": -100
     },
     {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
+      "name": "Fisherman's Wharf Retro Postcard",
+      "sku": "FISHERMANSWHARF_RETRO_PC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -133,23 +147,15 @@
       "qty_recent": 0,
       "qty_prev": 5,
       "pct": -100
-    },
-    {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
     }
   ],
   "category_trends": [
+    {
+      "category": "Tea Towels",
+      "qty_recent": 28,
+      "qty_prev": 29,
+      "pct": 93
+    },
     {
       "category": "Pencil Pouches",
       "qty_recent": 1,
@@ -157,16 +163,10 @@
       "pct": -75
     },
     {
-      "category": "Tea Towels",
-      "qty_recent": 26,
-      "qty_prev": 30,
-      "pct": 73
-    },
-    {
       "category": "Cards",
-      "qty_recent": 40,
-      "qty_prev": 55,
-      "pct": 45
+      "qty_recent": 43,
+      "qty_prev": 58,
+      "pct": 48
     }
   ]
 }
