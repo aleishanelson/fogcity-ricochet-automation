@@ -1,29 +1,29 @@
 {
-  "updated": "December 17, 2026",
-  "period_label": "12/8 \u2013 12/17, 2026",
-  "total_units": 91,
+  "updated": "December 18, 2026",
+  "period_label": "12/9 \u2013 12/18, 2026",
+  "total_units": 86,
   "revenue": {
-    "yesterday": 194.48,
-    "yesterday_label": "12/17",
-    "weekly": 5367.93,
-    "monthly": 9885.29,
-    "ytd": 171897.43
+    "yesterday": 363.49,
+    "yesterday_label": "12/18",
+    "weekly": 5282.95,
+    "monthly": 10248.78,
+    "ytd": 172260.92
   },
   "top10": [
     {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
-      "qty": 13
+      "qty": 11
     },
     {
       "name": "3 for $11",
       "sku": "POSTCARDS3FOR11",
-      "qty": 13
+      "qty": 11
     },
     {
-      "name": "SF Illustrated Landmark",
-      "sku": "LDMKS_SF_MAG",
-      "qty": 11
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
+      "qty": 9
     },
     {
       "name": "Bay Area Map",
@@ -31,9 +31,9 @@
       "qty": 9
     },
     {
-      "name": "Retro Golden Gate Bridge Poster Magnet",
-      "sku": "SF_RETRO_GGB_MAG",
-      "qty": 8
+      "name": "SF Illustrated Landmark",
+      "sku": "LDMKS_SF_MAG",
+      "qty": 9
     },
     {
       "name": "West Coast Best Coast",
@@ -51,23 +51,23 @@
       "qty": 7
     },
     {
-      "name": "SF Landmark Notebooks (Set of 3)",
-      "sku": "NB-SFICONS-3P",
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_GC",
       "qty": 7
     },
     {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_GC",
+      "name": "Golden Gate Travel Poster Sticker",
+      "sku": "GGTRAVELPOSTER_STICKER",
       "qty": 7
     }
   ],
   "hot": [
     {
-      "name": "SF Bridge Dad Hat - Navy",
-      "sku": "DH-001-NB",
-      "qty_recent": 3,
+      "name": "Seasons Greetings",
+      "sku": "SEASONSGREETINGS_GC",
+      "qty_recent": 4,
       "qty_prev": 1,
-      "pct": 500
+      "pct": 700
     },
     {
       "name": "Knitted Merry Christmas Sweater",
@@ -77,8 +77,8 @@
       "pct": 500
     },
     {
-      "name": "Seasons Greetings",
-      "sku": "SEASONSGREETINGS_GC",
+      "name": "City By The Bay Local Notion",
+      "sku": "MAG-CITYBYTHEBAY-LOCALNOTION",
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
@@ -91,8 +91,8 @@
       "pct": 500
     },
     {
-      "name": "City By The Bay Local Notion",
-      "sku": "MAG-CITYBYTHEBAY-LOCALNOTION",
+      "name": "SF Bridge Dad Hat - Navy",
+      "sku": "DH-001-NB",
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
@@ -107,15 +107,22 @@
   ],
   "cold": [
     {
-      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
-      "sku": "FW_ILLUSTRATED_STICKER",
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "ACRYLIC Fishermans Wharf",
-      "sku": "MAG-AC-SF-FWHARF",
+      "name": "UC Berkeley 8x10",
+      "sku": "BERKELEY_CAMPUS_BW_8X10",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Bay Area Map",
+      "sku": "BAYAREAMAP_GC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -128,22 +135,15 @@
       "pct": -100
     },
     {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
+      "name": "ACRYLIC Fishermans Wharf",
+      "sku": "MAG-AC-SF-FWHARF",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -151,22 +151,22 @@
   ],
   "category_trends": [
     {
+      "category": "Cards",
+      "qty_recent": 46,
+      "qty_prev": 42,
+      "pct": 119
+    },
+    {
       "category": "Tea Towels",
       "qty_recent": 28,
-      "qty_prev": 29,
-      "pct": 93
+      "qty_prev": 27,
+      "pct": 107
     },
     {
       "category": "Pencil Pouches",
       "qty_recent": 1,
       "qty_prev": 8,
       "pct": -75
-    },
-    {
-      "category": "Cards",
-      "qty_recent": 44,
-      "qty_prev": 58,
-      "pct": 52
     }
   ]
 }
