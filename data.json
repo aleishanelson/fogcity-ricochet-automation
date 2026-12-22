@@ -1,13 +1,13 @@
 {
-  "updated": "December 20, 2026",
-  "period_label": "12/11 \u2013 12/20, 2026",
-  "total_units": 102,
+  "updated": "December 21, 2026",
+  "period_label": "12/12 \u2013 12/21, 2026",
+  "total_units": 104,
   "revenue": {
-    "yesterday": 475.97,
-    "yesterday_label": "12/20",
-    "weekly": 4969.15,
-    "monthly": 11471.35,
-    "ytd": 173483.49
+    "yesterday": 256.48,
+    "yesterday_label": "12/21",
+    "weekly": 5125.63,
+    "monthly": 11727.83,
+    "ytd": 173739.97
   },
   "top10": [
     {
@@ -28,12 +28,12 @@
     {
       "name": "Retro Golden Gate Bridge Poster Sticker",
       "sku": "RETRO_GGB_STICKER",
-      "qty": 11
+      "qty": 12
     },
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 9
+      "qty": 11
     },
     {
       "name": "San Francisco Landmark Sticker Sheet",
@@ -41,23 +41,23 @@
       "qty": 9
     },
     {
-      "name": "Twists and Turns",
-      "sku": "TWISTSANDTURNS_GC",
-      "qty": 8
-    },
-    {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
       "qty": 8
     },
     {
-      "name": "SF City Name",
-      "sku": "SFCITYNAME_STICKER",
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
       "qty": 7
     },
     {
-      "name": "Retro Golden Gate Bridge Poster Magnet",
-      "sku": "SF_RETRO_GGB_MAG",
+      "name": "Bay Area Map",
+      "sku": "BAYAREA_MAP_TT",
+      "qty": 7
+    },
+    {
+      "name": "Twists and Turns",
+      "sku": "TWISTSANDTURNS_GC",
       "qty": 7
     }
   ],
@@ -70,11 +70,11 @@
       "pct": 1100
     },
     {
-      "name": "San Francisco 8x10",
-      "sku": "SF_BW_8X10",
-      "qty_recent": 6,
+      "name": "City By The Bay Local Notion",
+      "sku": "MAG-CITYBYTHEBAY-LOCALNOTION",
+      "qty_recent": 4,
       "qty_prev": 1,
-      "pct": 1100
+      "pct": 700
     },
     {
       "name": "Seasons Greetings",
@@ -84,11 +84,11 @@
       "pct": 700
     },
     {
-      "name": "City By The Bay Local Notion",
-      "sku": "MAG-CITYBYTHEBAY-LOCALNOTION",
-      "qty_recent": 4,
+      "name": "I'd Climb Any Hill",
+      "sku": "IDCLIMBANYHILL_GC",
+      "qty_recent": 3,
       "qty_prev": 1,
-      "pct": 700
+      "pct": 500
     },
     {
       "name": "San Diego 8x10",
@@ -98,8 +98,8 @@
       "pct": 500
     },
     {
-      "name": "SF Bridge Dad Hat - Navy",
-      "sku": "DH-001-NB",
+      "name": "San Francisco State University 8x10",
+      "sku": "SFSU_BW_8X10",
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
@@ -107,31 +107,31 @@
   ],
   "cold": [
     {
-      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
-      "sku": "FW_ILLUSTRATED_STICKER",
+      "name": "Bay Area Map",
+      "sku": "BAYAREAMAP_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Wishing You A Sweet Birthday Card",
+      "sku": "SWEETBDAY_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 0,
       "qty_prev": 4,
       "pct": -100
     },
     {
-      "name": "Lombard Street Retro Postcard",
-      "sku": "LOMBARDST_RETRO_PC",
+      "name": "SFCITYBYTHEBAY_CIRCLE_STICKER-2",
+      "sku": "SFCITYBYTHEBAY_CIRCLE_STICKER-2",
       "qty_recent": 0,
       "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Fisherman's Wharf Retro Postcard",
-      "sku": "FISHERMANSWHARF_RETRO_PC",
-      "qty_recent": 0,
-      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -142,31 +142,31 @@
       "pct": -100
     },
     {
-      "name": "Bay Area Map",
-      "sku": "BAYAREAMAP_GC",
+      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
+      "sku": "FW_ILLUSTRATED_STICKER",
       "qty_recent": 0,
-      "qty_prev": 3,
+      "qty_prev": 4,
       "pct": -100
     }
   ],
   "category_trends": [
     {
+      "category": "Pencil Pouches",
+      "qty_recent": 1,
+      "qty_prev": 7,
+      "pct": -71
+    },
+    {
       "category": "Cards",
-      "qty_recent": 45,
-      "qty_prev": 45,
-      "pct": 100
+      "qty_recent": 42,
+      "qty_prev": 50,
+      "pct": 68
     },
     {
       "category": "Tea Towels",
-      "qty_recent": 27,
-      "qty_prev": 30,
-      "pct": 80
-    },
-    {
-      "category": "Map Prints",
-      "qty_recent": 44,
-      "qty_prev": 50,
-      "pct": 76
+      "qty_recent": 26,
+      "qty_prev": 33,
+      "pct": 58
     }
   ]
 }
