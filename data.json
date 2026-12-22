@@ -70,6 +70,13 @@
       "pct": 1100
     },
     {
+      "name": "Seasons Greetings",
+      "sku": "SEASONSGREETINGS_GC",
+      "qty_recent": 4,
+      "qty_prev": 1,
+      "pct": 700
+    },
+    {
       "name": "City By The Bay Local Notion",
       "sku": "MAG-CITYBYTHEBAY-LOCALNOTION",
       "qty_recent": 4,
@@ -77,11 +84,11 @@
       "pct": 700
     },
     {
-      "name": "Seasons Greetings",
-      "sku": "SEASONSGREETINGS_GC",
-      "qty_recent": 4,
+      "name": "San Francisco State University 8x10",
+      "sku": "SFSU_BW_8X10",
+      "qty_recent": 3,
       "qty_prev": 1,
-      "pct": 700
+      "pct": 500
     },
     {
       "name": "I'd Climb Any Hill",
@@ -96,16 +103,16 @@
       "qty_recent": 3,
       "qty_prev": 1,
       "pct": 500
-    },
-    {
-      "name": "San Francisco State University 8x10",
-      "sku": "SFSU_BW_8X10",
-      "qty_recent": 3,
-      "qty_prev": 1,
-      "pct": 500
     }
   ],
   "cold": [
+    {
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 4,
+      "pct": -100
+    },
     {
       "name": "Bay Area Map",
       "sku": "BAYAREAMAP_GC",
@@ -121,10 +128,17 @@
       "pct": -100
     },
     {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
+      "name": "Lombard Street Retro Postcard",
+      "sku": "LOMBARDST_RETRO_PC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "ACRYLIC Fishermans Wharf",
+      "sku": "MAG-AC-SF-FWHARF",
+      "qty_recent": 0,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -132,20 +146,6 @@
       "sku": "SFCITYBYTHEBAY_CIRCLE_STICKER-2",
       "qty_recent": 0,
       "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Bon Voyage",
-      "sku": "BONVOYAGE_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 4,
-      "pct": -100
-    },
-    {
-      "name": "Illustrated Fisherman\u2018s Wharf Landmark",
-      "sku": "FW_ILLUSTRATED_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 4,
       "pct": -100
     }
   ],
