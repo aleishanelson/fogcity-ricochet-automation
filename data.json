@@ -1,13 +1,13 @@
 {
-  "updated": "December 22, 2026",
-  "period_label": "12/13 \u2013 12/22, 2026",
-  "total_units": 97,
+  "updated": "December 23, 2026",
+  "period_label": "12/14 \u2013 12/23, 2026",
+  "total_units": 92,
   "revenue": {
-    "yesterday": 642.98,
-    "yesterday_label": "12/22",
-    "weekly": 5489.64,
-    "monthly": 12370.81,
-    "ytd": 174382.95
+    "yesterday": 667.41,
+    "yesterday_label": "12/23",
+    "weekly": 5720.09,
+    "monthly": 13038.22,
+    "ytd": 175050.36
   },
   "top10": [
     {
@@ -23,32 +23,12 @@
     {
       "name": "3 for $11",
       "sku": "POSTCARDS3FOR11",
-      "qty": 11
+      "qty": 10
     },
     {
       "name": "Retro Golden Gate Bridge Poster Sticker",
       "sku": "RETRO_GGB_STICKER",
-      "qty": 11
-    },
-    {
-      "name": "SF Illustrated Landmark",
-      "sku": "LDMKS_SF_MAG",
-      "qty": 9
-    },
-    {
-      "name": "SF Landmarks Mug",
-      "sku": "MUG-SF-LDMKS",
-      "qty": 9
-    },
-    {
-      "name": "ACRYLIC Golden Gate Bridge",
-      "sku": "MAG-AC-SF-GGB",
-      "qty": 8
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Magnet",
-      "sku": "SF_RETRO_GGB_MAG",
-      "qty": 8
+      "qty": 10
     },
     {
       "name": "San Francisco Landmarks Ornament",
@@ -56,29 +36,56 @@
       "qty": 8
     },
     {
+      "name": "Knitted Merry Christmas Sweater",
+      "sku": "KNITTEDSWEATER_GC",
+      "qty": 8
+    },
+    {
       "name": "San Francisco Landmark Sticker Sheet",
       "sku": "SS-SF-LDMKS",
       "qty": 8
+    },
+    {
+      "name": "SF Illustrated Landmark",
+      "sku": "LDMKS_SF_MAG",
+      "qty": 8
+    },
+    {
+      "name": "SF Landmarks Mug",
+      "sku": "MUG-SF-LDMKS",
+      "qty": 8
+    },
+    {
+      "name": "Twists and Turns",
+      "sku": "TWISTSANDTURNS_GC",
+      "qty": 7
     }
   ],
   "hot": [
     {
       "name": "Knitted Merry Christmas Sweater",
       "sku": "KNITTEDSWEATER_GC",
-      "qty_recent": 7,
+      "qty_recent": 8,
       "qty_prev": 1,
-      "pct": 1300
+      "pct": 1500
     },
     {
-      "name": "Seasons Greetings",
-      "sku": "SEASONSGREETINGS_GC",
+      "name": "I'd Climb Any Hill",
+      "sku": "IDCLIMBANYHILL_GC",
       "qty_recent": 4,
       "qty_prev": 1,
       "pct": 700
     },
     {
-      "name": "I'd Climb Any Hill",
-      "sku": "IDCLIMBANYHILL_GC",
+      "name": "San Diego 8x10",
+      "sku": "SANDIEGO_BW_8X10",
+      "qty_recent": 4,
+      "qty_prev": 1,
+      "pct": 700
+    },
+    {
+      "name": "Seasons Greetings",
+      "sku": "SEASONSGREETINGS_GC",
       "qty_recent": 4,
       "qty_prev": 1,
       "pct": 700
@@ -91,26 +98,19 @@
       "pct": 500
     },
     {
-      "name": "San Diego 8x10",
-      "sku": "SANDIEGO_BW_8X10",
-      "qty_recent": 3,
+      "name": "SF Felt Lettered Dad Hat - Navy",
+      "sku": "DH-003-NB",
+      "qty_recent": 2,
       "qty_prev": 1,
-      "pct": 500
-    },
-    {
-      "name": "San Francisco State University 8x10",
-      "sku": "SFSU_BW_8X10",
-      "qty_recent": 3,
-      "qty_prev": 1,
-      "pct": 500
+      "pct": 300
     }
   ],
   "cold": [
     {
-      "name": "Bon Voyage",
-      "sku": "BONVOYAGE_STICKER",
+      "name": "Wishing You A Sweet Birthday Card",
+      "sku": "SWEETBDAY_GC",
       "qty_recent": 0,
-      "qty_prev": 4,
+      "qty_prev": 3,
       "pct": -100
     },
     {
@@ -121,29 +121,29 @@
       "pct": -100
     },
     {
-      "name": "Bay Area 9x12",
-      "sku": "BAYAREA_BW_9X12",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Sunny and 75 in SF Card",
-      "sku": "SUNNYAND75SF_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Wishing You A Sweet Birthday Card",
-      "sku": "SWEETBDAY_GC",
+      "name": "Painted Lady Keychain- Blue",
+      "sku": "KC-PAINTEDLADY-BLUE",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "Pennant",
-      "sku": "SFPENNANT_STICKER",
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Stanford",
+      "sku": "TT-CAMPUS-STANFORD",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Bay Area 9x12",
+      "sku": "BAYAREA_BW_9X12",
       "qty_recent": 0,
       "qty_prev": 5,
       "pct": -100
@@ -152,21 +152,21 @@
   "category_trends": [
     {
       "category": "Cards",
-      "qty_recent": 42,
-      "qty_prev": 52,
-      "pct": 62
+      "qty_recent": 44,
+      "qty_prev": 53,
+      "pct": 66
     },
     {
       "category": "Pencil Pouches",
       "qty_recent": 1,
-      "qty_prev": 5,
-      "pct": -60
+      "qty_prev": 4,
+      "pct": -50
     },
     {
-      "category": "Keychains",
-      "qty_recent": 16,
-      "qty_prev": 25,
-      "pct": 28
+      "category": "Landmark Prints",
+      "qty_recent": 11,
+      "qty_prev": 17,
+      "pct": 29
     }
   ]
 }
