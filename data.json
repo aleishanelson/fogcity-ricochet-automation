@@ -1,13 +1,13 @@
 {
-  "updated": "December 23, 2026",
-  "period_label": "12/14 \u2013 12/23, 2026",
-  "total_units": 92,
+  "updated": "December 24, 2026",
+  "period_label": "12/15 \u2013 12/24, 2026",
+  "total_units": 97,
   "revenue": {
-    "yesterday": 667.41,
-    "yesterday_label": "12/23",
-    "weekly": 5720.09,
-    "monthly": 13038.22,
-    "ytd": 175050.36
+    "yesterday": 363.49,
+    "yesterday_label": "12/24",
+    "weekly": 5889.1,
+    "monthly": 13401.71,
+    "ytd": 175413.85
   },
   "top10": [
     {
@@ -18,22 +18,22 @@
     {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
+      "qty": 12
+    },
+    {
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
       "qty": 11
+    },
+    {
+      "name": "SF Illustrated Landmark",
+      "sku": "LDMKS_SF_MAG",
+      "qty": 10
     },
     {
       "name": "3 for $11",
       "sku": "POSTCARDS3FOR11",
       "qty": 10
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 10
-    },
-    {
-      "name": "San Francisco Landmarks Ornament",
-      "sku": "ORNAMENT-SF-LDMK",
-      "qty": 8
     },
     {
       "name": "Knitted Merry Christmas Sweater",
@@ -46,11 +46,6 @@
       "qty": 8
     },
     {
-      "name": "SF Illustrated Landmark",
-      "sku": "LDMKS_SF_MAG",
-      "qty": 8
-    },
-    {
       "name": "SF Landmarks Mug",
       "sku": "MUG-SF-LDMKS",
       "qty": 8
@@ -58,7 +53,12 @@
     {
       "name": "Twists and Turns",
       "sku": "TWISTSANDTURNS_GC",
-      "qty": 7
+      "qty": 8
+    },
+    {
+      "name": "West Coast Best Coast",
+      "sku": "WESTCOASTBESTCOAST_STICKER",
+      "qty": 8
     }
   ],
   "hot": [
@@ -70,8 +70,8 @@
       "pct": 1500
     },
     {
-      "name": "San Diego 8x10",
-      "sku": "SANDIEGO_BW_8X10",
+      "name": "Seasons Greetings",
+      "sku": "SEASONSGREETINGS_GC",
       "qty_recent": 4,
       "qty_prev": 1,
       "pct": 700
@@ -84,8 +84,8 @@
       "pct": 700
     },
     {
-      "name": "Seasons Greetings",
-      "sku": "SEASONSGREETINGS_GC",
+      "name": "San Diego 8x10",
+      "sku": "SANDIEGO_BW_8X10",
       "qty_recent": 4,
       "qty_prev": 1,
       "pct": 700
@@ -107,43 +107,43 @@
   ],
   "cold": [
     {
-      "name": "Painted Lady Keychain- Blue",
-      "sku": "KC-PAINTEDLADY-BLUE",
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
+      "name": "Blue Icons Postcard",
+      "sku": "SFICONS_BLUE_PC",
       "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Pennant",
-      "sku": "SFPENNANT_STICKER",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Stanford",
-      "sku": "TT-CAMPUS-STANFORD",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Sunny and 75 in SF Card",
-      "sku": "SUNNYAND75SF_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
+      "qty_prev": 4,
       "pct": -100
     },
     {
       "name": "Wishing You A Sweet Birthday Card",
       "sku": "SWEETBDAY_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "San Francisco Icons Magnet Set",
+      "sku": "SANFRANCISCOICONS_MAGNETSET",
+      "qty_recent": 0,
+      "qty_prev": 7,
+      "pct": -100
+    },
+    {
+      "name": "Bright Holidays Greeting Card",
+      "sku": "BRIGHTHOLIDAYS_GC",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -153,8 +153,8 @@
     {
       "category": "Cards",
       "qty_recent": 44,
-      "qty_prev": 53,
-      "pct": 66
+      "qty_prev": 54,
+      "pct": 63
     },
     {
       "category": "Pencil Pouches",
@@ -163,10 +163,10 @@
       "pct": -50
     },
     {
-      "category": "Landmark Prints",
-      "qty_recent": 11,
-      "qty_prev": 17,
-      "pct": 29
+      "category": "Tea Towels",
+      "qty_recent": 26,
+      "qty_prev": 37,
+      "pct": 41
     }
   ]
 }
