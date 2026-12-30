@@ -1,74 +1,67 @@
 {
-  "updated": "December 28, 2026",
-  "period_label": "12/19 \u2013 12/28, 2026",
-  "total_units": 102,
+  "updated": "December 29, 2026",
+  "period_label": "12/20 \u2013 12/29, 2026",
+  "total_units": 81,
   "revenue": {
-    "yesterday": 205.49,
-    "yesterday_label": "12/28",
-    "weekly": 4828.52,
-    "monthly": 14183.67,
-    "ytd": 176195.81
+    "yesterday": 54.0,
+    "yesterday_label": "12/29",
+    "weekly": 4239.54,
+    "monthly": 14237.67,
+    "ytd": 176249.81
   },
   "top10": [
     {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
-      "qty": 15
-    },
-    {
-      "name": "Golden Gate Travel Poster Sticker",
-      "sku": "GGTRAVELPOSTER_STICKER",
       "qty": 13
     },
     {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
-      "qty": 12
-    },
-    {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 12
+      "qty": 9
     },
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 10
+      "qty": 9
     },
     {
-      "name": "3 for $11",
-      "sku": "POSTCARDS3FOR11",
-      "qty": 8
-    },
-    {
-      "name": "San Francisco Landmark Sticker Sheet",
-      "sku": "SS-SF-LDMKS",
-      "qty": 8
-    },
-    {
-      "name": "SF Landmarks Mug",
-      "sku": "MUG-SF-LDMKS",
-      "qty": 8
-    },
-    {
-      "name": "West Coast Best Coast",
-      "sku": "WESTCOASTBESTCOAST_STICKER",
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
       "qty": 8
     },
     {
       "name": "San Francisco Landmarks Ornament",
       "sku": "ORNAMENT-SF-LDMK",
       "qty": 8
+    },
+    {
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty": 8
+    },
+    {
+      "name": "Golden Gate Travel Poster Sticker",
+      "sku": "GGTRAVELPOSTER_STICKER",
+      "qty": 7
+    },
+    {
+      "name": "SF Landmarks Mug",
+      "sku": "MUG-SF-LDMKS",
+      "qty": 7
+    },
+    {
+      "name": "West Coast Best Coast",
+      "sku": "WESTCOASTBESTCOAST_STICKER",
+      "qty": 7
+    },
+    {
+      "name": "ACRYLIC Painted Ladies",
+      "sku": "MAG-AC-SF-PLADIES",
+      "qty": 5
     }
   ],
   "hot": [
-    {
-      "name": "Painted Ladies Retro Postcard",
-      "sku": "PAINTEDLADIES_RETRO_PC",
-      "qty_recent": 3,
-      "qty_prev": 1,
-      "pct": 500
-    },
     {
       "name": "Ferry Building Travel Poster Magnet",
       "sku": "FERRYBUILDINGTP_MAG",
@@ -77,32 +70,39 @@
       "pct": 500
     },
     {
-      "name": "Geometric Christmas Tree Card",
-      "sku": "GC-XMAS-25-03",
-      "qty_recent": 3,
-      "qty_prev": 1,
-      "pct": 500
-    },
-    {
-      "name": "State of California 8x10",
-      "sku": "STATEOFCALIFORNIA_BW_8X10",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
-      "name": "San Francisco Block Font",
-      "sku": "SF_BLOCKFONT_MAG",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
       "name": "Cable Car Magnet",
       "sku": "SF_CABLECAR_MAG",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
+    },
+    {
+      "name": "San Diego 8x10",
+      "sku": "SANDIEGO_BW_8X10",
+      "qty_recent": 3,
+      "qty_prev": 2,
+      "pct": 200
+    },
+    {
+      "name": "Washington DC 9x12",
+      "sku": "WASHDC_BW_9X12",
+      "qty_recent": 2,
+      "qty_prev": 0,
+      "pct": 150
+    },
+    {
+      "name": "UC Berkeley 9x12",
+      "sku": "BERKELEY_CAMPUS_BW_9X12",
+      "qty_recent": 2,
+      "qty_prev": 0,
+      "pct": 150
+    },
+    {
+      "name": "CA State Blue",
+      "sku": "CA_BLOCKFONT_BLUE_STICKER",
+      "qty_recent": 2,
+      "qty_prev": 0,
+      "pct": 150
     }
   ],
   "cold": [
@@ -114,8 +114,15 @@
       "pct": -100
     },
     {
-      "name": "Stanford",
-      "sku": "TT-CAMPUS-STANFORD",
+      "name": "Home Sweet SF (flat)",
+      "sku": "HOMESWEETSF_MAG",
+      "qty_recent": 0,
+      "qty_prev": 12,
+      "pct": -100
+    },
+    {
+      "name": "Sunny and 75 in SF Card",
+      "sku": "SUNNYAND75SF_GC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -128,22 +135,15 @@
       "pct": -100
     },
     {
+      "name": "Stanford",
+      "sku": "TT-CAMPUS-STANFORD",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
       "name": "Bay Area 9x12",
       "sku": "BAYAREA_BW_9X12",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Painted Lady Keychain- Pink",
-      "sku": "KC-PAINTEDLADY-PINK",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Sunny and 75 in SF Card",
-      "sku": "SUNNYAND75SF_GC",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -151,22 +151,22 @@
   ],
   "category_trends": [
     {
-      "category": "Map Prints",
-      "qty_recent": 46,
-      "qty_prev": 69,
-      "pct": 33
-    },
-    {
-      "category": "Postcards",
-      "qty_recent": 32,
-      "qty_prev": 49,
-      "pct": 31
-    },
-    {
       "category": "Cards",
-      "qty_recent": 24,
-      "qty_prev": 69,
-      "pct": -30
+      "qty_recent": 20,
+      "qty_prev": 72,
+      "pct": -44
+    },
+    {
+      "category": "Landmark Prints",
+      "qty_recent": 6,
+      "qty_prev": 19,
+      "pct": -37
+    },
+    {
+      "category": "Map Prints",
+      "qty_recent": 42,
+      "qty_prev": 65,
+      "pct": 29
     }
   ]
 }
