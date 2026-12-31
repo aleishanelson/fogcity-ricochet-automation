@@ -1,34 +1,34 @@
 {
-  "updated": "December 29, 2026",
-  "period_label": "12/20 \u2013 12/29, 2026",
-  "total_units": 81,
+  "updated": "December 30, 2026",
+  "period_label": "12/21 \u2013 12/30, 2026",
+  "total_units": 86,
   "revenue": {
-    "yesterday": 54.0,
-    "yesterday_label": "12/29",
-    "weekly": 4239.54,
-    "monthly": 14237.67,
-    "ytd": 176249.81
+    "yesterday": 333.49,
+    "yesterday_label": "12/30",
+    "weekly": 3905.62,
+    "monthly": 14571.16,
+    "ytd": 176583.3
   },
   "top10": [
     {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
-      "qty": 13
-    },
-    {
-      "name": "SFO Luggage Tag Keychain",
-      "sku": "KC-SFO-LUGGAGETAG",
-      "qty": 9
+      "qty": 15
     },
     {
       "name": "SF Illustrated Landmark",
       "sku": "LDMKS_SF_MAG",
-      "qty": 9
+      "qty": 12
     },
     {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 8
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty": 10
+    },
+    {
+      "name": "Golden Gate Travel Poster Sticker",
+      "sku": "GGTRAVELPOSTER_STICKER",
+      "qty": 9
     },
     {
       "name": "San Francisco Landmarks Ornament",
@@ -36,56 +36,49 @@
       "qty": 8
     },
     {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
-      "qty": 8
+      "name": "Retro Golden Gate Bridge Poster Sticker",
+      "sku": "RETRO_GGB_STICKER",
+      "qty": 7
     },
     {
-      "name": "Golden Gate Travel Poster Sticker",
-      "sku": "GGTRAVELPOSTER_STICKER",
+      "name": "SFO Luggage Tag Keychain",
+      "sku": "KC-SFO-LUGGAGETAG",
       "qty": 7
     },
     {
       "name": "SF Landmarks Mug",
       "sku": "MUG-SF-LDMKS",
-      "qty": 7
+      "qty": 6
+    },
+    {
+      "name": "Retro Golden Gate Bridge Poster Magnet",
+      "sku": "SF_RETRO_GGB_MAG",
+      "qty": 6
     },
     {
       "name": "West Coast Best Coast",
       "sku": "WESTCOASTBESTCOAST_STICKER",
-      "qty": 7
-    },
-    {
-      "name": "ACRYLIC Painted Ladies",
-      "sku": "MAG-AC-SF-PLADIES",
-      "qty": 5
+      "qty": 6
     }
   ],
   "hot": [
     {
       "name": "Ferry Building Travel Poster Magnet",
       "sku": "FERRYBUILDINGTP_MAG",
-      "qty_recent": 3,
+      "qty_recent": 4,
       "qty_prev": 1,
-      "pct": 500
+      "pct": 700
     },
     {
-      "name": "Cable Car Magnet",
-      "sku": "SF_CABLECAR_MAG",
-      "qty_recent": 2,
-      "qty_prev": 1,
-      "pct": 300
-    },
-    {
-      "name": "San Diego 8x10",
-      "sku": "SANDIEGO_BW_8X10",
+      "name": "I'd Climb Any Hill",
+      "sku": "IDCLIMBANYHILL_GC",
       "qty_recent": 3,
       "qty_prev": 2,
       "pct": 200
     },
     {
-      "name": "CA State Blue",
-      "sku": "CA_BLOCKFONT_BLUE_STICKER",
+      "name": "Washington DC 9x12",
+      "sku": "WASHDC_BW_9X12",
       "qty_recent": 2,
       "qty_prev": 0,
       "pct": 150
@@ -103,19 +96,40 @@
       "qty_recent": 2,
       "qty_prev": 0,
       "pct": 150
+    },
+    {
+      "name": "Colored Pencil Kit (Blue Cap)",
+      "sku": "COLOREDPENCILKIT_BLUE",
+      "qty_recent": 2,
+      "qty_prev": 0,
+      "pct": 150
     }
   ],
   "cold": [
     {
-      "name": "Bay Area 9x12",
-      "sku": "BAYAREA_BW_9X12",
+      "name": "CA State White and Black",
+      "sku": "CA_BLOCKFONT_BW_STICKER",
+      "qty_recent": 0,
+      "qty_prev": 4,
+      "pct": -100
+    },
+    {
+      "name": "Cable Car Film Postcard",
+      "sku": "PC-SF-14",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "Sunny and 75 in SF Card",
-      "sku": "SUNNYAND75SF_GC",
+      "name": "UC Berkeley 8x10",
+      "sku": "BERKELEY_CAMPUS_BW_8X10",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "State of California 8x10",
+      "sku": "STATEOFCALIFORNIA_BW_8X10",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
@@ -128,45 +142,31 @@
       "pct": -100
     },
     {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "Stanford",
-      "sku": "TT-CAMPUS-STANFORD",
+      "name": "Bon Voyage",
+      "sku": "BONVOYAGE_STICKER",
       "qty_recent": 0,
       "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Home Sweet SF (flat)",
-      "sku": "HOMESWEETSF_MAG",
-      "qty_recent": 0,
-      "qty_prev": 12,
       "pct": -100
     }
   ],
   "category_trends": [
     {
-      "category": "Cards",
-      "qty_recent": 20,
-      "qty_prev": 72,
-      "pct": -44
-    },
-    {
       "category": "Landmark Prints",
-      "qty_recent": 6,
+      "qty_recent": 5,
       "qty_prev": 19,
-      "pct": -37
+      "pct": -47
     },
     {
-      "category": "Map Prints",
-      "qty_recent": 42,
-      "qty_prev": 65,
-      "pct": 29
+      "category": "Cards",
+      "qty_recent": 21,
+      "qty_prev": 72,
+      "pct": -42
+    },
+    {
+      "category": "Keychains",
+      "qty_recent": 11,
+      "qty_prev": 34,
+      "pct": -35
     }
   ]
 }
