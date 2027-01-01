@@ -1,19 +1,19 @@
 {
-  "updated": "December 30, 2026",
-  "period_label": "12/21 \u2013 12/30, 2026",
-  "total_units": 86,
+  "updated": "December 31, 2026",
+  "period_label": "12/22 \u2013 12/31, 2026",
+  "total_units": 96,
   "revenue": {
-    "yesterday": 333.49,
-    "yesterday_label": "12/30",
-    "weekly": 3905.62,
-    "monthly": 14571.16,
-    "ytd": 176583.3
+    "yesterday": 436.44,
+    "yesterday_label": "12/31",
+    "weekly": 3978.57,
+    "monthly": 15007.6,
+    "ytd": 177019.74
   },
   "top10": [
     {
       "name": "ACRYLIC Golden Gate Bridge",
       "sku": "MAG-AC-SF-GGB",
-      "qty": 15
+      "qty": 18
     },
     {
       "name": "SF Illustrated Landmark",
@@ -21,14 +21,14 @@
       "qty": 12
     },
     {
-      "name": "Home Sweet SF",
-      "sku": "HOMESWEETSF_STICKER",
-      "qty": 10
-    },
-    {
       "name": "Golden Gate Travel Poster Sticker",
       "sku": "GGTRAVELPOSTER_STICKER",
-      "qty": 9
+      "qty": 12
+    },
+    {
+      "name": "Home Sweet SF",
+      "sku": "HOMESWEETSF_STICKER",
+      "qty": 11
     },
     {
       "name": "San Francisco Landmarks Ornament",
@@ -36,29 +36,29 @@
       "qty": 8
     },
     {
-      "name": "Retro Golden Gate Bridge Poster Sticker",
-      "sku": "RETRO_GGB_STICKER",
-      "qty": 7
-    },
-    {
       "name": "SFO Luggage Tag Keychain",
       "sku": "KC-SFO-LUGGAGETAG",
       "qty": 7
     },
     {
-      "name": "SF Landmarks Mug",
-      "sku": "MUG-SF-LDMKS",
-      "qty": 6
+      "name": "Golden Gate Travel Poster Magnet (new version)",
+      "sku": "GOLDENGATETP_MAG",
+      "qty": 7
     },
     {
       "name": "Retro Golden Gate Bridge Poster Magnet",
       "sku": "SF_RETRO_GGB_MAG",
-      "qty": 6
+      "qty": 7
     },
     {
       "name": "West Coast Best Coast",
       "sku": "WESTCOASTBESTCOAST_STICKER",
-      "qty": 6
+      "qty": 7
+    },
+    {
+      "name": "Bay Area Map",
+      "sku": "BAYAREA_MAP_TT",
+      "qty": 7
     }
   ],
   "hot": [
@@ -70,42 +70,70 @@
       "pct": 700
     },
     {
-      "name": "I'd Climb Any Hill",
-      "sku": "IDCLIMBANYHILL_GC",
-      "qty_recent": 3,
-      "qty_prev": 2,
-      "pct": 200
-    },
-    {
       "name": "Painted Ladies Retro Postcard",
       "sku": "PAINTEDLADIES_RETRO_PC",
-      "qty_recent": 3,
-      "qty_prev": 0,
-      "pct": 150
-    },
-    {
-      "name": "UC Berkeley 9x12",
-      "sku": "BERKELEY_CAMPUS_BW_9X12",
       "qty_recent": 2,
-      "qty_prev": 0,
-      "pct": 150
+      "qty_prev": 1,
+      "pct": 300
     },
     {
-      "name": "Washington DC 9x12",
-      "sku": "WASHDC_BW_9X12",
+      "name": "UC Berkeley",
+      "sku": "TT-CAMPUS-BERKELEY",
       "qty_recent": 2,
-      "qty_prev": 0,
-      "pct": 150
+      "qty_prev": 1,
+      "pct": 300
     },
     {
-      "name": "CA State Blue",
-      "sku": "CA_BLOCKFONT_BLUE_STICKER",
-      "qty_recent": 3,
-      "qty_prev": 0,
-      "pct": 150
+      "name": "Painted Lady Keychain- Blue",
+      "sku": "KC-PAINTEDLADY-BLUE",
+      "qty_recent": 2,
+      "qty_prev": 1,
+      "pct": 300
+    },
+    {
+      "name": "Lake Tahoe (Cursive)  8x10",
+      "sku": "LAKETAHOE_BW_8X10",
+      "qty_recent": 2,
+      "qty_prev": 1,
+      "pct": 300
+    },
+    {
+      "name": "3 for $11",
+      "sku": "STICKERS3FOR11",
+      "qty_recent": 6,
+      "qty_prev": 4,
+      "pct": 200
     }
   ],
   "cold": [
+    {
+      "name": "Cable Car Film Postcard",
+      "sku": "PC-SF-14",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "UC Berkeley 8x10",
+      "sku": "BERKELEY_CAMPUS_BW_8X10",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "I'd Give My Window Seat Up For You",
+      "sku": "WINDOWSEAT_GC",
+      "qty_recent": 0,
+      "qty_prev": 5,
+      "pct": -100
+    },
+    {
+      "name": "Stanford",
+      "sku": "TT-CAMPUS-STANFORD",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
     {
       "name": "Sunny and 75 in SF Card",
       "sku": "SUNNYAND75SF_GC",
@@ -119,54 +147,26 @@
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
-    },
-    {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
-      "name": "UC Berkeley 8x10",
-      "sku": "BERKELEY_CAMPUS_BW_8X10",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "Cable Car Film Postcard",
-      "sku": "PC-SF-14",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "State of California 8x10",
-      "sku": "STATEOFCALIFORNIA_BW_8X10",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
     }
   ],
   "category_trends": [
     {
-      "category": "Landmark Prints",
-      "qty_recent": 5,
-      "qty_prev": 19,
-      "pct": -47
+      "category": "Cards",
+      "qty_recent": 18,
+      "qty_prev": 74,
+      "pct": -51
     },
     {
-      "category": "Cards",
-      "qty_recent": 21,
-      "qty_prev": 72,
-      "pct": -42
+      "category": "Landmark Prints",
+      "qty_recent": 6,
+      "qty_prev": 18,
+      "pct": -33
     },
     {
       "category": "Keychains",
       "qty_recent": 11,
-      "qty_prev": 34,
-      "pct": -35
+      "qty_prev": 32,
+      "pct": -31
     }
   ]
 }
