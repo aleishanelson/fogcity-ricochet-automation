@@ -77,8 +77,8 @@
       "pct": 300
     },
     {
-      "name": "UC Berkeley",
-      "sku": "TT-CAMPUS-BERKELEY",
+      "name": "Lake Tahoe (Cursive)  8x10",
+      "sku": "LAKETAHOE_BW_8X10",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
@@ -91,8 +91,8 @@
       "pct": 300
     },
     {
-      "name": "Lake Tahoe (Cursive)  8x10",
-      "sku": "LAKETAHOE_BW_8X10",
+      "name": "UC Berkeley",
+      "sku": "TT-CAMPUS-BERKELEY",
       "qty_recent": 2,
       "qty_prev": 1,
       "pct": 300
@@ -107,27 +107,6 @@
   ],
   "cold": [
     {
-      "name": "Cable Car Film Postcard",
-      "sku": "PC-SF-14",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "UC Berkeley 8x10",
-      "sku": "BERKELEY_CAMPUS_BW_8X10",
-      "qty_recent": 0,
-      "qty_prev": 3,
-      "pct": -100
-    },
-    {
-      "name": "I'd Give My Window Seat Up For You",
-      "sku": "WINDOWSEAT_GC",
-      "qty_recent": 0,
-      "qty_prev": 5,
-      "pct": -100
-    },
-    {
       "name": "Stanford",
       "sku": "TT-CAMPUS-STANFORD",
       "qty_recent": 0,
@@ -135,15 +114,36 @@
       "pct": -100
     },
     {
-      "name": "Sunny and 75 in SF Card",
-      "sku": "SUNNYAND75SF_GC",
+      "name": "Cable Car Film Postcard",
+      "sku": "PC-SF-14",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
     },
     {
-      "name": "Bon Voyage",
-      "sku": "BONVOYAGE_STICKER",
+      "name": "State of California 8x10",
+      "sku": "STATEOFCALIFORNIA_BW_8X10",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Painted Lady Keychain- Pink",
+      "sku": "KC-PAINTEDLADY-PINK",
+      "qty_recent": 0,
+      "qty_prev": 3,
+      "pct": -100
+    },
+    {
+      "name": "Geometric Christmas Tree Card",
+      "sku": "GC-XMAS-25-03",
+      "qty_recent": 0,
+      "qty_prev": 4,
+      "pct": -100
+    },
+    {
+      "name": "UC Berkeley 8x10",
+      "sku": "BERKELEY_CAMPUS_BW_8X10",
       "qty_recent": 0,
       "qty_prev": 3,
       "pct": -100
